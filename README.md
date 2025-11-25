@@ -1,5 +1,14 @@
-## Hi there 👋
-
+## Hi there 👋 I am Frontend Developer Focusing on QA Automation (JavaScript/TypeScript)
+### Aksana Bandarenka  
+#### About me  
+Highly motivated programmer with a strong foundation in JavaScript and OOP acquired through Frontend development. Eager to transition my coding skills and passion for quality assurance into a career as a QA Automation.
+#### Skills   
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/ru/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 <!--
 **AksanaBond/AksanaBond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
